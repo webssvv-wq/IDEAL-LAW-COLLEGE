@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Institute of Law - Dynamic Law College & Admin CMS",
+  "description": "Fully dynamic bilingual Indian Law College portal and comprehensive Admin CMS with course, faculty, notice, menu, page, gallery, document, and admission management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

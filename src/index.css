@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee.paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rich CMS HTML prose styling */
+.cms-prose h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f294a;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.cms-prose h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #7c1d24;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.cms-prose p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+  color: #334155;
+}
+
+.cms-prose ul,
+.cms-prose ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  color: #334155;
+}
+
+.cms-prose ul {
+  list-style-type: disc;
+}
+
+.cms-prose ol {
+  list-style-type: decimal;
+}
+
+.cms-prose li {
+  margin-bottom: 0.35rem;
+  line-height: 1.65;
+}
+
+.cms-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+}
+
+.cms-prose th,
+.cms-prose td {
+  border: 1px solid #cbd5e1;
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+}
+
+.cms-prose th {
+  background-color: #0f294a;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.cms-prose tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+.cms-prose a {
+  color: #7c1d24;
+  text-decoration: underline;
+  font-weight: 500;
+}
